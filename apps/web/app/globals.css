@@ -3429,3 +3429,4 @@ a {
     padding: 24px 18px;
   }
 }
+.chat-messages:focus-visible {  outline-offset: -2px;}
