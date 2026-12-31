@@ -3089,3 +3089,4 @@ a {
     break-inside: avoid;
   }
 }
+.chat-messages:focus-visible { outline-offset: -2px; }
